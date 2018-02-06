@@ -10,6 +10,8 @@ http://www.runoob.com/cprogramming/c-tutorial.html
 
 # 最小系列
 
+每個都要有教師範例和習題
+
 * 最小翻譯系統
 * 最小 parser
 * 最小語句生成
