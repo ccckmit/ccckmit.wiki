@@ -1,0 +1,23 @@
+# C 語言入門
+
+* 基本語法
+* 函數
+* 指標
+* 結構
+* 函式庫
+
+# 最小系列
+
+* 最小 assembler
+* 最小 virtual machine
+* 最小 compiler
+* 最小 os
+
+# nand2tetris
+
+* assembler
+* virtual machine
+* compiler
+* os
+
+
