@@ -1,5 +1,7 @@
 # C 語言入門
 
+http://www.runoob.com/cprogramming/c-tutorial.html
+
 * 基本語法
 * 函數
 * 指標
@@ -19,5 +21,4 @@
 * virtual machine
 * compiler
 * os
-
 
