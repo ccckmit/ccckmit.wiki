@@ -18,7 +18,7 @@ http://www.runoob.com/cprogramming/c-tutorial.html
 * 最小 assembler
 * 最小 virtual machine
 * 最小 compiler
-* 最小 os -- 試著用 mini-arm-os + emu
+* 最小 os -- 試著用 mini-arm-os + qemu
 
 # nand2tetris
 
