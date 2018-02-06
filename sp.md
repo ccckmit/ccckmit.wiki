@@ -10,6 +10,9 @@ http://www.runoob.com/cprogramming/c-tutorial.html
 
 # 最小系列
 
+* 最小翻譯系統
+* 最小 parser
+* 最小語句生成
 * 最小 assembler
 * 最小 virtual machine
 * 最小 compiler
@@ -21,4 +24,3 @@ http://www.runoob.com/cprogramming/c-tutorial.html
 * virtual machine
 * compiler
 * os
-
