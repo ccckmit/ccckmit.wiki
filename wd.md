@@ -16,9 +16,11 @@
   * 字型
   * 大小
   * 布局
-  * 功能表
   * 測欄
   * transform
-
+4. JavaScript
+  * Node.js
+  * JS in Browser
+  * 功能表
 
   
