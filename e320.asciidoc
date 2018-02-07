@@ -1,0 +1,17 @@
+# E320 教室
+
+## MAC
+
+* 中文輸入
+
+## Shell
+
+* ls
+* cd
+* pwd
+* mv
+* cp
+* git
+
+ 
+
