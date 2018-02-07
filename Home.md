@@ -1,1 +1,5 @@
-Welcome to the ccckmit wiki!
+* [E320 教室](e320)
+* [Github](github)
+* [系統程式](sp)
+* [人工智慧](ai)
+* [網頁設計](wd)
