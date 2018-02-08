@@ -18,6 +18,7 @@ http://www.runoob.com/cprogramming/c-tutorial.html
 * 最小 assembler
 * 最小 virtual machine
 * 最小 compiler
+  * http://ccckmit.wikidot.com/cd:c
 * 最小 os -- 試著用 mini-arm-os + qemu
 
 # nand2tetris
@@ -33,4 +34,6 @@ http://www.runoob.com/cprogramming/c-tutorial.html
 * https://github.com/raoulmillais/linux-system-programming
 * https://github.com/PacktPublishing/Go-Systems-Programming
 * https://github.com/SeraphStudio/library/tree/master/Books/Robert%20Love/Linux%20System%20Programming%20(34)
+* https://github.com/cliffwoo/LSP_CN
+* 
 
