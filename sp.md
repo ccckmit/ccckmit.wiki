@@ -26,3 +26,11 @@ http://www.runoob.com/cprogramming/c-tutorial.html
 * virtual machine
 * compiler
 * os
+
+# 參考資料
+
+* https://github.com/wuzhouhui/misc
+* https://github.com/raoulmillais/linux-system-programming
+* https://github.com/PacktPublishing/Go-Systems-Programming
+* https://github.com/SeraphStudio/library/tree/master/Books/Robert%20Love/Linux%20System%20Programming%20(34)
+
